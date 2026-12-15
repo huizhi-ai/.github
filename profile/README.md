@@ -1,11 +1,14 @@
 <div align="center">
 
-# Huizhi AI Lab · Ahout Us
+# Huizhi AI Lab · About Us
 
 **A small team in China building AI applications — focused on putting AI to work in real scenarios, for everyone. Open source, issues welcome.**
 
 **Lightweight, local-first developer tools & AI-native instrumentation built in pure standard libraries.**
 
+一个在中国致力于构建AI应用的小团队——专注于让AI在真实场景中发挥作用，服务于每一个人。开源项目，欢迎提交Issue。
+
+基于纯标准库构建的轻量级、本地优先的开发者工具与AI原生仪表盘。
 </div>
 
 ---
