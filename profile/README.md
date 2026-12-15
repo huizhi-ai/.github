@@ -2,6 +2,8 @@
 
 # Huizhi AI · Open Source
 
+**A small team in China building AI applications — focused on putting AI to work in real scenarios, for everyone. Open source, issues welcome.**
+
 **Lightweight, local-first developer tools & AI-native instrumentation built in pure standard libraries.**
 
 </div>
