@@ -1,6 +1,6 @@
 <div align="center">
 
-# Huizhi AI · Open Source
+# Huizhi AI Lab · Ahout Us
 
 **A small team in China building AI applications — focused on putting AI to work in real scenarios, for everyone. Open source, issues welcome.**
 
