@@ -5,7 +5,7 @@
 
 **A small AI team in China, focused on vertical AI applications that work for everyone.**
 
-我们是来自中国的 AI 应用小团队——专注让垂直场景 AI 应用发挥作用，普惠每一个人。
+我们是来自中国的 AI 应用小团队——专注让垂直领域 AI 应用发挥作用，普惠每一个人。
 
 </div>
 
