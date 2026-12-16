@@ -1,6 +1,6 @@
 <div align="center">
 
-# Huizhi AI Lab
+# HuiZhi AI Lab
 汇智 AI 创新部
 
 **A small AI team in China, focused on vertical AI applications that work for everyone.**
