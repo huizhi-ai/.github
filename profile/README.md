@@ -19,9 +19,9 @@
 
 ### [AI-IAM](https://github.com/huizhi-ai/AI-IAM) · `AI Control Hub`
 
-OAuth 2.0 (authorization code) and multi-tenant isolation, in one auth center for AI agents. Agents multiply faster than your permission model: sync DingTalk org, create AI IAM orgs, set agent permissions, compose permission bundles freely, manage users and access roles, and issue API keys — all in one place instead of scattering checks across menus, APIs and data. Add an agent, pick a bundle, issue a key; access control stays in one decision point as the roster grows.
+OAuth 2.0 (authorization code) and multi-tenant isolation, in one auth center for AI agents. Agents multiply faster than your permission model: sync DingTalk org, create AI IAM orgs, set agent permissions, compose permission bundles freely, manage users and access roles, and issue API keys — all in one place instead of scattering checks across menus, APIs and data. Add an agent, pick a bundle, issue a key; access control stays in one decision point as the roster grows.One auth center, every agent.
 
-标准 OAuth 2.0（授权码）、多租户隔离的 AI 统一鉴权中心。智能体的数量增长总是快过权限模型：这里是同一处即可完成钉钉组织同步、建立 AI IAM 组织、设置智能体权限、自由组合权限套餐、管理用户与访问角色、签发 API 密钥——不必把校验散落在菜单、接口和数据三处。加一个智能体、选一个套餐、签一把密钥，团队怎么扩张，权限都只在一处判定。
+标准 OAuth 2.0（授权码）、多租户隔离的 AI 统一鉴权中心。智能体的数量增长总是快过权限模型：这里是同一处即可完成钉钉组织同步、建立 AI IAM 组织、设置智能体权限、自由组合权限套餐、管理用户与访问角色、签发 API 密钥——不必把校验散落在菜单、接口和数据三处。加一个智能体、选一个套餐、签一把密钥，团队怎么扩张，权限都只在一处判定。一个鉴权中心，管住所有智能体。
 
 ### [Auto-Agent-Monitor](https://github.com/huizhi-ai/Auto-Agent-Monitor) · `agent-usage`
 
