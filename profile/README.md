@@ -23,7 +23,7 @@ OAuth 2.0 (authorization code) and multi-tenant isolation, in one auth center fo
 
 标准 OAuth 2.0（授权码）、多租户隔离的 AI 统一鉴权中心。智能体的数量增长总是快过权限模型：这里是同一处即可完成钉钉组织同步、建立 AI IAM 组织、设置智能体权限、自由组合权限套餐、管理用户与访问角色、签发 API 密钥——不必把校验散落在菜单、接口和数据三处。加一个智能体、选一个套餐、签一把密钥，团队怎么扩张，权限都只在一处判定。一个鉴权中心，管住所有智能体。
 
-### [Auto-Agent-Monitor](https://github.com/huizhi-ai/Auto-Agent-Monitor) · `agent-usage`
+### [Auto-Agent-Monitor](https://github.com/huizhi-ai/Auto-Agent-Monitor) · `Agent-usage`
 
 Zero-dependency (`Python >= 3.9`, stdlib only), local-first web dashboard, CLI, and MCP server (stdio + HTTP) for monitoring AI coding agent token usage, cache efficiency, 5-hour quota pace, subscription ROI, and context bloat across 11 local agent sources. Try it without any logs: `agent-usage --demo`.
 
