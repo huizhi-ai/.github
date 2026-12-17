@@ -5,9 +5,12 @@
 
 **Hello everyone, we're a small AI team in China, focused on vertical AI applications that work for everyone.**
 
-大家好，我们是来自中国的 AI 应用小团队——专注让垂直领域 AI 应用发挥作用，普惠每一个人。
+**大家好，我们是来自中国的 AI 应用小团队——专注让垂直领域 AI 应用发挥作用，普惠每一个人。**
 
 <img src="team-2026-v3.jpg" alt="Huizhi AI Lab team · 汇智 AI 创新部合照" width="400">
+
+
+<sub>**Members：ZhenYu Su(open-source initiator) / Kang Ye / JinJun Li / Huai Huang / WeiWen Cao / YeWang Cai / ZiKai Lin / RenCheng Deng**</sub>
 
 </div>
 
