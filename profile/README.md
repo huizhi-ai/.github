@@ -10,7 +10,7 @@
 <img src="team-2026-v3.jpg" alt="Huizhi AI Lab team · 汇智 AI 创新部合照" width="400">
 
 
-##### **Members：ZhenYu Su(open-source initiator) / Kang Ye / JinJun Li / Huai Huang / WeiWen Cao / YeWang Cai / ZiKai Lin / ChunHua Zhou / RenCheng Deng** #####
+##### **Members：ZhenYu Su(initiator) / Kang Ye / JinJun Li / Huai Huang / WeiWen Cao / YeWang Cai / ZiKai Lin / ChunHua Zhou / RenCheng Deng** #####
 
 ##### **团队成员：苏震宇(开源发起人) / 叶康 / 李金骏 / 黄怀 / 曹炜文 / 蔡业旺 / 林子凯 / 周春华 / 邓仁城** #####
 
